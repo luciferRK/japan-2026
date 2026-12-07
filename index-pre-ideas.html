@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#151515">
+<title>Japan 2026–27 · Travel Journal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#151515;--panel:#1d1d1d;--ink:#f1f1f1;--mute:#9b9b9b;--line:#2c2c2c;--rust:#bf401f;--rust-hi:#ff6a42;--teal:#1b8f8b;--blue:#2f86ff;--blue-soft:#8fc1ff;--red:#ff7a6b;
+--head:'Anton',Impact,'Arial Narrow',sans-serif;--body:'Poppins',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body)}
+a{color:inherit}
+/* decorative lines like the portfolio hero */
+.bgfx{position:fixed;inset:0;z-index:0;pointer-events:none}
+.bgfx svg{width:100%;height:100%}
+/* fixed header */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:18px 26px;pointer-events:none}
+.logo{pointer-events:auto;display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo i{width:44px;height:44px;border-radius:50%;background:#1b1b1b;display:grid;place-items:center;font:700 14px var(--body);font-style:normal;color:#fff;border:1px solid #333}
+.logo span{white-space:nowrap;font:500 13px var(--body);letter-spacing:.32em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.burger{pointer-events:auto;width:44px;height:36px;background:none;border:0;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:9px}
+.burger b{display:block;height:3px;background:#fff;border-radius:2px;filter:drop-shadow(0 1px 4px rgba(0,0,0,.4))}
+/* slide-out blue menu */
+.menu{position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);background:var(--blue);z-index:40;padding:28px 34px;overflow:auto;transform:translateX(100%);transition:transform .35s ease}
+.menu.open{transform:none}
+.menu .x{background:none;border:0;color:#fff;font-size:42px;line-height:1;cursor:pointer;padding:0 0 10px}
+.menu nav a{display:block;text-decoration:none;color:#fff;font:400 20px/1.2 var(--body);padding:9px 0 9px 6px}
+.menu nav a b{display:inline-block;width:62px;font-weight:600;opacity:.75;font-size:15px}
+.menu nav a:hover{text-decoration:underline}
+.menu nav .grp{font:600 11px var(--body);letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:.7;margin:22px 0 4px 6px}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:35;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.open{opacity:1;pointer-events:auto}
+/* hero: books-site split panels */
+.hero{position:relative;z-index:1;display:grid;grid-template-columns:1.45fr 1fr;min-height:72vh}
+.h-l{background:var(--rust);padding:120px 56px 56px;display:grid;grid-template-columns:1.5fr .8fr;gap:30px;align-content:center}
+.h-l h1{font:400 clamp(48px,6.6vw,104px)/1.06 var(--head);margin:0;color:#fff;letter-spacing:.005em;text-transform:none}
+.h-nav{list-style:none;margin:0;padding:0;align-self:center}
+.h-nav li{margin:0 0 26px}
+.h-nav a{text-decoration:none;font:500 18px var(--body);text-transform:uppercase;color:#fff;padding-left:14px;border-left:3px solid transparent}
+.h-nav a:hover{border-left-color:#fff}
+.h-r{background:var(--teal);padding:120px 48px 56px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.h-r .kick{font:400 26px/1.2 var(--head);color:#fff}
+.h-r .big{font:600 clamp(32px,3.6vw,52px)/1.1 var(--body);margin:14px 0 4px;color:#fff}
+.h-r p{margin:0 0 6px;color:#e5f6f5;font-size:15px;line-height:1.5}
+.btn{display:inline-block;align-self:flex-start;margin-top:18px;border:1.5px solid #fff;border-radius:999px;padding:11px 34px;text-decoration:none;font:500 16px var(--body);color:#fff}
+.btn:hover{background:#fff;color:var(--teal)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.h-l{grid-template-columns:1fr;padding:110px 24px 36px}.h-r{padding:36px 24px 44px}}
+/* body */
+main{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 28px 80px}
+.tools{position:sticky;top:0;z-index:10;background:var(--bg);padding:14px 64px 14px 84px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line);margin:0 0 6px}
+.tools input{flex:1;min-width:220px;padding:11px 18px;border:1px solid #3a3a3a;border-radius:999px;background:#1b1b1b;color:#fff;font:400 14px var(--body)}
+.tools input::placeholder{color:#777}
+.chip{font:500 12px var(--body);padding:9px 16px;border:1px solid #444;background:none;color:#ddd;border-radius:999px;cursor:pointer}
+.chip.on{background:var(--rust);border-color:var(--rust);color:#fff}
+#count{font:400 12px var(--body);color:var(--mute)}
+.sect{position:relative;padding:92px 0 10px}
+.ghost{position:absolute;top:8px;left:-6px;font:400 clamp(70px,13vw,170px)/1 var(--head);color:#222;text-transform:uppercase;letter-spacing:.01em;user-select:none;pointer-events:none;white-space:nowrap}
+.sect h3{position:relative;margin:0 0 16px;font:400 36px/1.1 var(--body);color:#fff;padding-left:min(38%,360px)}
+.panel-in{position:relative;padding-left:min(38%,360px)}
+@media(max-width:800px){.sect h3,.panel-in{padding-left:0}.sect{padding-top:70px}}
+table{width:100%;border-collapse:collapse;font:400 14px/1.5 var(--body);margin-bottom:14px}
+td,th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;color:#d6d6d6}
+th{font:600 11px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+td:first-child{color:#fff;white-space:nowrap}
+.todo{color:var(--red);font-weight:600}
+.note{font:300 13px/1.6 var(--body);color:var(--mute);margin:8px 0 0}
+ul.plain{margin:6px 0 0;padding-left:20px;color:#cfcfcf}
+ul.plain li{margin:3px 0}
+.checks{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:10px;margin:0 0 16px;overflow:hidden}
+.checks div{padding:14px 18px;text-align:center}
+.checks div+div{border-left:1px solid var(--line)}
+.checks small{display:block;font:600 11px var(--body);letter-spacing:.16em;color:var(--mute)}
+.checks big{display:block;font:700 34px/1.1 var(--body);color:#fff}
+.checks em{display:block;font:400 14px var(--body);color:#ddd}
+/* day cards */
+#days{padding-top:30px}
+.day{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:26px;overflow:hidden}
+.day.dim{opacity:.4}
+.dayhead{padding:22px 28px 18px;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.dayhead .date{font:600 12px var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--rust-hi)}
+.dayhead h3{margin:0;font:400 36px/1.1 var(--head);letter-spacing:.01em;color:#fff}
+.dayhead .city{margin-left:auto;font:400 12px var(--body);color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
+.blocks{padding:6px 28px 24px}
+.blk{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 18px;margin-top:14px;border-radius:12px;border:1px solid var(--line)}
+.blk.dim{opacity:.28}
+.blk.hit{box-shadow:0 0 0 2px #f2c230}
+.blk .tm{font:600 13px var(--body);color:var(--mute)}
+.blk h4{margin:0 0 2px;font:600 19px/1.3 var(--body);color:#fff}
+.blk p{margin:3px 0 0;font:300 15px/1.6 var(--body);color:#d8d8d8}
+.k-t{background:#112d4b;border-color:#25598f}
+.k-s{background:#0e3c3a;border-color:#1b6b68}
+.k-f{background:#3a1c13;border-color:#7a3520}
+.k-n{background:#1c1c1c}
+.route{margin-top:9px;font:500 14px/1.5 var(--body);color:var(--blue-soft)}
+.route::before{content:"Route · ";font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:var(--blue)}
+.warn{margin-top:9px;font:500 13px/1.5 var(--body);color:var(--red)}
+.pills{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.pill{font:500 12px var(--body);text-decoration:none;padding:6px 14px;border-radius:999px;border:1px solid currentColor;background:none}
+.k-t .pill{color:var(--blue-soft)}.k-s .pill{color:#6fe0d8}.k-f .pill{color:#ff9a7a}.k-n .pill{color:#bbb}
+.pill:hover{background:currentColor}.pill:hover span{color:#151515}
+.tag{display:inline-block;font:600 10px var(--body);letter-spacing:.12em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--blue);color:#fff;margin-left:8px;vertical-align:middle}
+footer{position:relative;z-index:1;color:var(--mute);font:300 13px var(--body);padding:10px 28px 60px;max-width:1120px;margin:0 auto}
+@media(max-width:900px){.logo span{display:none}}
+@media(max-width:700px){.blk{grid-template-columns:1fr;gap:4px}.dayhead h3{font-size:30px}}
+@media print{.topbar,.tools,.menu,.scrim,.bgfx{display:none}body{background:#fff;color:#000}}
+
+/* ---- mobile / touch ---- */
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;padding-bottom:env(safe-area-inset-bottom)}
+.chips{display:contents}
+.strip{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:70px}
+ .topbar{position:absolute;padding:12px 14px}
+ .logo span{display:none}.logo i{width:38px;height:38px}
+ .burger{position:fixed;top:max(10px,env(safe-area-inset-top));right:10px;width:44px;height:44px;background:rgba(21,21,21,.88);border:1px solid #333;border-radius:50%;align-items:center;gap:5px;z-index:31}
+ .burger b{width:20px;height:2px;filter:none}
+ .hero{min-height:0}
+ .h-l{display:block;padding:78px 18px 20px}
+ .h-l h1{font-size:clamp(42px,13vw,62px);line-height:1.05}
+ .h-nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:14px}
+ .h-nav li{margin:0}.h-nav a{font-size:12px;letter-spacing:.1em;padding:8px 0;border:0}
+ .h-r{padding:20px 18px 24px;gap:4px}
+ .h-r .kick{font-size:20px}.h-r .big{font-size:28px;margin:4px 0}
+ .h-r p{font-size:13px}.h-r p+p{display:none}
+ .btn{padding:11px 28px;margin-top:10px}
+ main{padding:0 14px 50px}
+ .tools{position:static;margin:0;padding:14px 0 6px;border:0;gap:10px;background:none}
+ .tools input{flex:1 1 100%;min-width:0;font-size:16px;padding:12px 18px}
+ .chips{display:flex;flex:1 1 100%;gap:8px;overflow-x:auto;scrollbar-width:none;align-items:center;padding-bottom:2px}
+ .chips::-webkit-scrollbar{display:none}
+ .chip{flex:none;padding:10px 16px;font-size:13px}
+ #count{flex:none;margin-left:4px}
+ .strip{display:flex;position:sticky;top:0;z-index:12;background:var(--bg);margin:0 -14px;padding:8px 62px 8px 14px;gap:6px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line)}
+ .strip::-webkit-scrollbar{display:none}
+ .strip a{flex:none;min-width:46px;padding:5px 8px;text-align:center;text-decoration:none;border:1px solid #3a3a3a;border-radius:10px;line-height:1.1;color:#ddd}
+ .strip a b{display:block;font:600 15px var(--body)}
+ .strip a small{font:500 10px var(--body);text-transform:uppercase;color:var(--mute)}
+ .strip a.on{background:var(--rust);border-color:var(--rust);color:#fff}
+ .strip a.on small{color:#fff}
+ .ghost{display:none}
+ .sect{padding:34px 0 4px}
+ .sect h3{font-size:26px;margin-bottom:10px;padding-left:0}
+ .panel-in{padding-left:0}
+ table,tbody,tr,td{display:block;width:100%}
+ tr:first-child{display:none}
+ tr{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+ td{padding:2px 0;border:0}
+ td:first-child{color:var(--rust-hi);font:600 12px var(--body);letter-spacing:.1em;text-transform:uppercase;white-space:normal}
+ td:nth-child(2){color:#fff;font-weight:600}
+ td:nth-child(3){font-size:13px;color:#bbb}
+ #days{padding-top:14px}
+ .day{border-radius:12px;margin-bottom:16px}
+ .dayhead{padding:14px 16px 10px;gap:2px 12px}
+ .dayhead h3{order:3;flex:1 1 100%;font-size:27px}
+ .blocks{padding:0 12px 14px}
+ .blk{padding:12px 13px;margin-top:10px;gap:2px}
+ .blk h4{font-size:17px}
+ .blk p{font-size:14px;line-height:1.55}
+ .blk .tm{font-size:12px}
+ .route{font-size:13px}
+ .pills{gap:6px;margin-top:10px}
+ .pill{padding:8px 13px;font-size:12px}
+ .menu{padding:max(22px,env(safe-area-inset-top)) 26px 26px}
+ .menu nav a{padding:12px 0 12px 4px}
+ footer{padding:0 14px 40px}
+}
+
+/* ---- map + to-do ---- */
+.panel-in.wide{padding-left:0}
+.mapbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#1b1b1b}
+.mapbox iframe{display:block;width:100%;height:520px;border:0;filter:invert(.92) hue-rotate(180deg) brightness(.9) contrast(.95)}
+.mapmsg{margin-top:10px;padding:14px 16px;border:1px solid #7a3520;border-radius:12px;background:#3a1c13;color:#ffb59f;font:500 14px/1.5 var(--body)}
+.mapmsg[hidden]{display:none}
+.sub{margin:22px 0 4px;font:600 12px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--rust-hi)}
+.sub:first-of-type{margin-top:4px}
+.checks-list label{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);color:#e2e2e2;font:300 15px/1.5 var(--body);cursor:pointer}
+.checks-list input{flex:none;width:20px;height:20px;margin-top:3px;accent-color:var(--rust-hi)}
+.checks-list b{font-weight:600;color:#fff}
+.checks-list input:checked+span{color:var(--mute);text-decoration:line-through}
+@media(max-width:900px){.mapbox iframe{height:380px}}
+@media print{.mapbox{display:none}}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"><svg viewBox="0 0 1000 700" preserveAspectRatio="none"><g fill="none" stroke="#2b2b2b" stroke-width="1" vector-effect="non-scaling-stroke"><path d="M665 0 L855 330 L1000 250"/><path d="M0 355 L60 250 L355 420 L305 505"/><path d="M0 600 L240 700"/></g></svg></div>
+
+<div class="topbar">
+  <a class="logo" href="#top"><i>JP</i><span>Japan 26–27</span></a>
+  <button class="burger" id="burger" aria-label="Open menu"><b></b><b></b><b></b></button>
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="menu" id="menu" aria-label="Menu">
+  <button class="x" id="close" aria-label="Close menu">×</button>
+  <nav id="nav"></nav>
+</aside>
+
+<header class="hero" id="top">
+  <div class="h-l">
+    <h1>Japan Trip Itinerary</h1>
+    <ul class="h-nav">
+      <li><a href="#bookings">Bookings</a></li>
+      <li><a href="#suica">Suica</a></li>
+      <li><a href="#days">Days</a></li>
+      <li><a href="#map">Map</a></li>
+      <li><a href="#open">To do</a></li>
+    </ul>
+  </div>
+  <div class="h-r">
+    <div class="kick">The loop</div>
+    <div class="big">17 Dec → 5 Jan</div>
+    <p>Tokyo · Hakone · Kyoto · Osaka · Hiroshima · Tokyo</p>
+    <p>Transport in blue, sights in teal, food in rust. Nara is deliberately excluded.</p>
+    <a class="btn" href="#d-2026-12-17">Start at day 1</a>
+  </div>
+</header>
+
+<main>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search places, stations, trains, food…" aria-label="Search itinerary">
+    <div class="chips">
+      <button class="chip on" data-f="all">All</button>
+      <button class="chip" data-f="t">Transport</button>
+      <button class="chip" data-f="s">Sights</button>
+      <button class="chip" data-f="f">Food</button>
+      <span id="count"></span>
+    </div>
+  </div>
+  <nav class="strip" id="strip" aria-label="Jump to day"></nav>
+
+  <section class="sect" id="bookings">
+    <div class="ghost">Bookings</div>
+    <h3>Stays &amp; flights</h3>
+    <div class="panel-in">
+      <table>
+        <tr><th>Dates</th><th>Stay</th><th>Details</th></tr>
+        <tr><td>17–22 Dec</td><td>Sakura Hostel Asakusa</td><td>2-24-2 Asakusa, Taito-ku · Ref 2049393583 · WiFi + breakfast</td></tr>
+        <tr><td>22–23 Dec</td><td>HAKONE TENT (onsen guesthouse)</td><td>1320-257 Gora, Hakone · Gora Stn (Tozan Line), ~2 min walk · Check-in Tue 22 Dec 15:00–22:00 · Check-out Wed 23 Dec until 10:00</td></tr>
+        <tr><td>23–27 Dec</td><td>Expo Hostel Kyoto</td><td>1-49 Murasakino Nishifujinomoricho, 603-8224 · In 23 Dec 3 PM, out 27 Dec 11 AM · HMD8MC9S2C</td></tr>
+        <tr><td>27–29 Dec</td><td>Osaka Airbnb (Dainn single room)</td><td>3-14-1 Tachibana, Nishinari Ward, 557-0051 · In 27 Dec 3 PM, out 29 Dec 11 AM · HMDFABPJ5B</td></tr>
+        <tr><td>29–30 Dec</td><td>WeBase Hiroshima</td><td>Booked</td></tr>
+        <tr><td>30 Dec–4 Jan</td><td>Wabi Sabi Hostel</td><td>5-12-3 Taishido, Setagaya · Nishi-Taishido Stn (Tokyu Setagaya Line), ~6 min walk · Check-in 15:00–22:00 · Booked</td></tr>
+      </table>
+      <table>
+        <tr><th>Flight</th><th>Route</th><th>Time</th></tr>
+        <tr><td>CX660</td><td>Mumbai T2 → Hong Kong T1</td><td>17 Dec 02:00 → 09:55</td></tr>
+        <tr><td>CX500</td><td>Hong Kong T1 → Tokyo Narita T2</td><td>17 Dec 15:25 → 20:20</td></tr>
+        <tr><td>CX543</td><td>Tokyo Haneda T3 → Hong Kong T1</td><td>4 Jan 10:10 → 14:25</td></tr>
+        <tr><td>CX623</td><td>Hong Kong T1 → Bengaluru T2</td><td>4 Jan 20:45 → 5 Jan 00:15</td></tr>
+      </table>
+      <p class="note">Booking ref DPLPZL. Carry required travel documents. Cathay advises arriving at least 2 hours before departure; check-in closes 60 minutes before. Missing a sector can void the rest of the booking. Hong Kong layovers: about 5h30 on 17 Dec (CX660 → CX500) and about 6h20 on 4 Jan (CX543 → CX623), both in T1. Return legs are Economy Light with 1 piece checked baggage.</p>
+    </div>
+  </section>
+
+  <section class="sect" id="suica">
+    <div class="ghost">Suica</div>
+    <h3>Suica plan</h3>
+    <div class="panel-in">
+      <p style="margin:0 0 8px;color:#d8d8d8">Get a Suica at Narita on arrival (or add one to your phone wallet) and top up about ¥3,000–5,000.</p>
+      <ul class="plain">
+        <li>Narita transfer, Tokyo metro and JR short hops</li>
+        <li>Convenience stores and station vending machines</li>
+        <li>Local movement around Asakusa, Shinjuku, Akihabara, Ueno, Toyosu</li>
+        <li>Works in Kyoto, Osaka and Hiroshima too (IC cards are interoperable)</li>
+        <li>Keep cash for temples, rural areas and markets</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sect" id="map">
+    <div class="ghost">Map</div>
+    <h3>Trip map</h3>
+    <div class="panel-in wide">
+      <div class="mapbox">
+        <iframe id="mapframe" title="Japan 2026 trip map" data-src="https://www.google.com/maps/d/embed?mid=16spjQsBAg-DLGQYfQsyEV14zSk66Q3c&amp;ehbc=2E312F" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <div class="mapmsg" id="mapmsg" hidden>The map needs an internet connection to load. Connect to the internet and it will appear here.</div>
+      <p class="note"><a href="https://www.google.com/maps/d/viewer?mid=16spjQsBAg-DLGQYfQsyEV14zSk66Q3c" target="_blank" rel="noopener">Open the map in Google Maps</a></p>
+    </div>
+  </section>
+
+  <section class="sect" id="days-head" style="padding-bottom:0">
+    <div class="ghost">Days</div>
+    <h3>Day by day</h3>
+  </section>
+  <div id="days"></div>
+
+  <section class="sect" id="open">
+    <div class="ghost">To do</div>
+    <h3>To do &amp; check later</h3>
+    <div class="panel-in">
+      <h4 class="sub">Only you can do these</h4>
+      <div class="checks-list" id="todo-now"></div>
+      <h4 class="sub">Check closer to the date</h4>
+      <div class="checks-list" id="todo-later"></div>
+      <p class="note">Ticks are saved on this device.</p>
+    </div>
+  </section>
+</main>
+<footer>Times from memory and bookings. Re-verify train and ferry times closer to the date.</footer>
+
+<script>
+const T='t',S='s',F='f',N='n';
+// block: [kind, time, title, text, routeNote, pills[], warn]
+const DAYS=[
+{d:'2026-12-17',city:'Tokyo',title:'Arrival, soft landing',b:[
+ [T,'02:00 → 09:55','CX660 Mumbai → Hong Kong','Mumbai T2 to Hong Kong T1. Departs just after midnight on 17 Dec.','',['Chhatrapati Shivaji Maharaj International Airport Terminal 2','Hong Kong International Airport Terminal 1']],
+ [T,'09:55 → 15:25','Hong Kong layover','About 5h30 in T1. Same itinerary, so bags should be checked through to Narita (confirm at Mumbai check-in). Eat, rest, charge devices.','',['Hong Kong International Airport Terminal 1']],
+ [T,'15:25 → 20:20','CX500 Hong Kong → Tokyo Narita','Hong Kong T1 to Narita T2.','',['Narita Airport T2']],
+ [T,'20:20','Narita Airport → Ueno → Asakusa','Land at Narita T2, immigration, buy Suica.','Narita T2 → Keisei Skyliner/Access Express → Keisei Ueno → Ginza Line to Asakusa → walk to the hostel.',['Narita Airport T2','Keisei Ueno Station','Asakusa Station'] ],
+ [N,'Night','Sakura Hostel Asakusa','2-24-2 Asakusa, Taito-ku. Check in, rest. Keep it light.','',['Sakura Hostel Asakusa Tokyo']],
+ [F,'Optional','Shinjuku Golden Gai after 9 PM','Only if energy allows. No photos, look for English-sign bars.','',['Golden Gai Shinjuku']]]},
+{d:'2026-12-18',city:'Tokyo',title:'Shinjuku day',b:[
+ [S,'Morning','Shinjuku Gyoen','Big garden, quiet start.','',['Shinjuku Gyoen']],
+ [S,'Afternoon','Suga Shrine','The staircase is the Your Name shot.','Shinjuku → Yotsuya → Suga Shrine, short walk.',['Suga Shrine Tokyo','Yotsuya Station']],
+ [F,'Evening','Omoide Yokocho','Yakitori alleys by Shinjuku Station.','',['Omoide Yokocho']]]},
+{d:'2026-12-19',city:'Tokyo',title:'East Tokyo + Akihabara',b:[
+ [S,'06:30','Senso-ji','Beat the crowds, walk Nakamise-dori after.','',['Senso-ji','Nakamise-dori']],
+ [S,'Midday','Tokyo Skytree','','Asakusa → walk 20 min or Tobu Skytree Line to Tokyo Skytree.',['Tokyo Skytree']],
+ [S,'Afternoon','Akihabara','Anime core. Electronics: Yodobashi Camera, BIC Camera nearby. Bring passport for tax-free.','',['Akihabara Station','Yodobashi Camera Akihabara']]]},
+{d:'2026-12-20',city:'Tokyo',title:'Tokyo DisneySea',b:[
+ [T,'Early','Asakusa → Maihama','Ticket booked for this day.','Asakusa → Tokyo Station → JR Keiyo Line → Maihama → Resort Line to DisneySea.',['Maihama Station','Tokyo Station']],
+ [S,'All day','Tokyo DisneySea','Tower of Terror, Journey to the Center of the Earth, Indiana Jones Adventure, Soaring: Fantastic Flight. Use the Disney Resort app for queues.','',['Tokyo DisneySea']]]},
+{d:'2026-12-21',city:'Tokyo',title:'Skydiving + TeamLab Planets',b:[
+ [T,'Leave ~05:45','Asakusa → Kawagoe → Skydive Nippon','Meeting time is 08:15 at the dropzone (Honda Airport, Kawajima). The trip has no rail station, so plan train to a nearby station plus taxi. Pre-book a taxi for about 07:30, since taxis at a suburban station at that hour may not be waiting. Pack the night before; this follows the long DisneySea day.','Asakusa → train to Kawagoe (about 1–1.5 h, check the exact route the night before) → taxi about 25–35 min to the dropzone. A local bus from Okegawa, Kawagoe or Honkawagoe stations is mentioned online but not confirmed, and is unlikely this early.',['Sakura Hostel Asakusa Tokyo','Kawagoe Station','496 Yamagayato Kawajima Hiki Saitama'],'No confirmed shuttle. Email or call Skydive Nippon and ask about station pickup before you go.'],
+ [S,'08:15','Skydive Nippon, Kawajima (Cameraman Package)','Meeting time 08:15. Pay ¥85,000 in cash at reception on the day. Photos and video included. Weather can delay or cancel jumps, so keep the morning flexible.','',['496 Yamagayato Kawajima Hiki Saitama'],'Bring ¥85,000 cash. Keep buffer before the 18:00 TeamLab slot.'],
+ [N,'After','Photos and video','Uploaded within 24 hours and stored for a limited time (minimum 7 days), so download soon. You can also bring a USB stick and save them on site.','',[]],
+ [S,'Afternoon','Yanaka or Ueno (optional)','Only if time allows.','',['Yanaka Ginza','Ueno Park']],
+ [S,'18:00–18:30','TeamLab Planets','Fixed reservation. Barefoot, wear shorts or roll up trousers.','Shin-Toyosu (Yurikamome) or Toyosu Station.',['teamLab Planets Toyosu','Shin-Toyosu Station']],
+ [F,'Evening','Dinner in Toyosu or Shinjuku','','',[]]]},
+{d:'2026-12-22',city:'Tokyo → Hakone',title:'Romancecar to Hakone',b:[
+ [T,'~08:30 leave','Sakura Hostel → Shinjuku','Check out and go with luggage. Allow about 60 min to Shinjuku with a buffer before the 10:00 departure.','Asakusa → Shinjuku by metro or JR (one or two transfers).',['Asakusa Station','Shinjuku Station']],
+ [T,'10:00 → 11:27','Shinjuku → Hakone-Yumoto, Romancecar','Booked. Scenic transfer.','Odakyu Romancecar from Shinjuku Station, arrives Hakone-Yumoto 11:27.',['Shinjuku Station','Hakone-Yumoto Station']],
+ [T,'11:30 → ~12:30','Hakone-Yumoto → Gora → HAKONE TENT','Check-in only opens at 15:00, so drop bags and ask whether they can hold them. Otherwise use a station coin locker.','Hakone-Yumoto → Hakone Tozan Line → Gora (about 35–40 min, check the hakonenavi.jp timetable) → HAKONE TENT, 2 min walk.',['Hakone-Yumoto Station','Gora Station Hakone','HAKONE TENT Gora Hakone']],
+ [N,'Option','Hakone Freepass','A Hakone Freepass from Odakyu bundles the Tozan Line and the Hakone loop transport. Compare its price with paying per ride, since you only come up once and leave via Odawara on 23 Dec. Check inclusions and price at hakonenavi.jp.','',[]],
+ [S,'~13:15 → dusk','Cable car, ropeway, Owakudani, Lake Ashi cruise','Start right after dropping bags. Winter daylight is short and the last ropeway and cruise run early. The cruise is the first thing to drop if you are late; return the same way by ropeway and cable car.','Gora → Gora–Sounzan cable car → Hakone Ropeway → Owakudani → Togendai → Lake Ashi cruise.',['Hakone Ropeway','Owakudani','Lake Ashi Hakone'],'Verify ropeway maintenance and last-run times.'],
+ [N,'15:00–22:00','Check in at HAKONE TENT','Check-in window Tue 15:00–22:00. Onsen after the day out.','',['HAKONE TENT Gora Hakone']]]},
+{d:'2026-12-23',city:'Hakone → Kyoto',title:'Open-Air Museum, then Shinkansen',b:[
+ [N,'By 10:00','Check out of HAKONE TENT','Check-out until 10:00 on Wed. Sort luggage (carry or station locker) before the museum.','Gora → Tozan Line one stop to Chokoku-no-Mori for the museum, then Tozan Line down to Odawara.',['HAKONE TENT Gora Hakone']],
+ [S,'Morning','Hakone Open-Air Museum','Leave by about 11:45 to be safe.','',['Hakone Open-Air Museum']],
+ [T,'13:35 → 16:34','Odawara → Kyoto, Kodama 827','Fixed booking.','Hakone Tozan Line → Odawara Station → Kodama 827 → Kyoto Station.',['Odawara Station','Kyoto Station'],'Tight from the museum. Check Tozan Line timing.'],
+ [S,'Evening','Check in at Expo Hostel, Gion at dusk','Check-in from 3 PM.','',['Expo Hostel Kyoto','Gion Kyoto']]]},
+{d:'2026-12-24',city:'Kyoto',title:'Fushimi Inari + Arashiyama',b:[
+ [S,'06:00','Fushimi Inari Taisha','Yotsutsuji midpoint optional.','Kyoto Station → JR Nara Line → Inari Station.',['Fushimi Inari Taisha','Inari Station']],
+ [F,'Late morning','Nishiki Market','','',['Nishiki Market']],
+ [S,'Afternoon','Arashiyama','Bamboo Grove, Tenryu-ji, Togetsukyo Bridge, Hozu River walk.','Kyoto Station → JR Sagano Line → Saga-Arashiyama.',['Arashiyama Bamboo Grove','Tenryu-ji','Saga-Arashiyama Station']],
+ [N,'Evening','Christmas Eve','Kyoto Tower area or relaxed dinner.','',['Kyoto Tower']]]},
+{d:'2026-12-25',city:'Kyoto',title:'Kyoto classics',b:[
+ [S,'09:00 sharp','Kinkaku-ji, then Ryoan-ji','','',['Kinkaku-ji','Ryoan-ji']],
+ [S,'~12:00 (tbd)','Knife-making workshop (not booked)','Not booked yet. Pick a Kyoto workshop and book ahead, since New Year closures reduce slots. A chopstick workshop is also not booked and can replace or sit beside this slot.','',[],'Book both soon, then lock the time.'],
+ [S,'Afternoon','Philosopher’s Path','Optional: Nanzen-ji, Eikan-do, Honen-in.','',['Philosopher\'s Path Kyoto','Nanzen-ji']],
+ [S,'Evening','Nijo Castle','Verify opening hours.','',['Nijo Castle']],
+ [F,'Dinner','Pontocho Alley','','',['Pontocho Alley']]]},
+{d:'2026-12-26',city:'Kyoto',title:'Kurama trek',b:[
+ [T,'Morning','Kyoto → Kurama','','Kyoto → Demachiyanagi Station → Eizan Railway to Kurama.',['Demachiyanagi Station','Kurama Station']],
+ [S,'Day','Kurama-dera to Kibune hike, Kurama Onsen','Wear grippy shoes, late December can be icy. Kurama forest has Demon Slayer / Princess Mononoke atmosphere.','',['Kurama-dera','Kibune Shrine','Kurama Onsen']],
+ [F,'Lunch','Mountain tofu / riverside kaiseki in Kibune','','',[]]]},
+{d:'2026-12-27',city:'Kyoto → Osaka',title:'Direct to Osaka (no Nara)',b:[
+ [T,'Morning','Kyoto → Osaka','Check out by 11:00, go directly. Drop bags if early.','JR Kyoto Line Special Rapid from Kyoto Station → Osaka / Shin-Osaka, then to Tennoji area.',['Kyoto Station','Osaka Station','Shin-Osaka Station']],
+ [N,'From 15:00','Check in at Dainn, Nishinari','3-14-1 Tachibana, Nishinari Ward.','',['3-14-1 Tachibana Nishinari Osaka']],
+ [S,'Afternoon','Shinsekai, Osaka Museum of History','','',['Shinsekai','Osaka Museum of History']],
+ [F,'Evening','Kuromon Ichiba, Dotonbori','Kushikatsu, takoyaki, okonomiyaki.','',['Kuromon Ichiba Market','Dotonbori']]]},
+{d:'2026-12-28',city:'Osaka',title:'Osaka full day',b:[
+ [S,'Morning','Osaka Castle','Verify opening hours.','',['Osaka Castle']],
+ [F,'Midday','Kuromon Ichiba Market','Less reliable as New Year closures start.','',['Kuromon Ichiba Market']],
+ [S,'Afternoon','Shinsekai','','',['Shinsekai']],
+ [S,'Evening','Osaka Hikari Renaissance, Nakanoshima','','',['Nakanoshima Osaka']]]},
+{d:'2026-12-29',city:'Osaka → Hiroshima',title:'Shinkansen west, Peace Park',b:[
+ [T,'08:32 → 09:58','Shin-Osaka → Hiroshima, Nozomi 111','Fixed booking. Check out by 11:00 (leave earlier). Aim for Shin-Osaka by 08:00.','Osaka area → JR to Shin-Osaka → Nozomi 111 → Hiroshima Station.',['Shin-Osaka Station','Hiroshima Station']],
+ [S,'Day','Peace Memorial Park, Museum, Atomic Bomb Dome','Children’s Peace Monument too.','',['Hiroshima Peace Memorial Park','Atomic Bomb Dome']],
+ [F,'Evening','Okonomimura','Hiroshima-style okonomiyaki.','',['Okonomimura Hiroshima']],
+ [N,'Night','WeBase Hiroshima','','',['WeBase Hiroshima']]]},
+{d:'2026-12-30',city:'Hiroshima → Tokyo',title:'Miyajima, then Shinkansen home',b:[
+ [N,'07:00','Check out, store luggage','Hostel storage or Hiroshima Station coin lockers.','',['Hiroshima Station']],
+ [T,'07:15 → 08:30','Hiroshima → Miyajima','','Hiroshima Station → JR Sanyo Line → Miyajimaguchi (~30 min) → JR ferry (~10 min).',['Miyajimaguchi Station','Miyajima Ferry Terminal']],
+ [S,'08:30–09:30','Itsukushima Shrine','Check tide and torii.','',['Itsukushima Shrine']],
+ [S,'09:30–12:30','Mt. Misen','Ropeway up (about 09:00–16:30 in winter), ~30 min summit hike.','',['Miyajima Ropeway Momijidani','Mt. Misen'],'Verify ropeway maintenance. Skip the summit if behind schedule.'],
+ [F,'12:30–14:00','Lunch on Miyajima','Oysters, anago, momiji manju. Check New Year hours.','',[]],
+ [T,'14:30 hard cutoff','Last ferry back','','Miyajima → Miyajimaguchi → Hiroshima Station by 15:30, collect bags.',['Hiroshima Station'],'If you miss this ferry the 18:08 Nozomi is at risk.'],
+ [T,'18:08 → 21:59','Hiroshima → Tokyo, Nozomi 192','Fixed booking. At the platform by 17:30 with a bento.','Hiroshima Station → Nozomi 192 → Tokyo Station → Shibuya → Tokyu Den-en-toshi to Sangenjaya → Tokyu Setagaya Line to Nishi-Taishido → walk about 6 min to Wabi Sabi (allow 45–60 min).',['Tokyo Station','Nishi-Taishido Station','Wabi Sabi Hostel Setagaya Tokyo'],'Arrival at Tokyo 21:59 puts you at the hostel around 23:00, but listed check-in is 15:00–22:00. Message Wabi Sabi about late arrival.']]},
+{d:'2026-12-31',city:'Tokyo',title:'New Year’s Eve',b:[
+ [S,'Day','Hamarikyu Gardens, Ginza','Akihabara if needed. Verify opening hours.','',['Hamarikyu Gardens','Ginza']],
+ [S,'Evening','Zojoji Temple','Bell and countdown with Tokyo Tower behind.','',['Zojoji Temple']],
+ [S,'After midnight','Shibuya','Crossing energy. Alternatives: Meiji Shrine, Roppongi Hills.','Late-night trains run on NYE, check last-train times.',['Shibuya Crossing']]]},
+{d:'2027-01-01',city:'Tokyo',title:'New Year’s Day',b:[
+ [S,'Morning','Meiji Shrine hatsumode, Yoyogi Park','Expect long queues.','',['Meiji Shrine','Yoyogi Park']],
+ [S,'Mid-morning','Fukubukuro shopping','','',['Harajuku Takeshita Street']],
+ [S,'Afternoon','Harajuku, Omotesando','','',['Omotesando']],
+ [F,'Evening','Wagyu dinner, Golden Gai final drink','Book ahead, many places close.','',['Golden Gai Shinjuku']]]},
+{d:'2027-01-02',city:'Yuzawa',title:'GALA Yuzawa skiing',b:[
+ [N,'Before the trip','What to book','Nothing is booked yet. Peak holiday day, so book ahead: (1) round-trip Shinkansen Tokyo ⇄ Echigo-Yuzawa, or a package bundling train and lift pass; (2) lift pass; (3) ski gear and clothing rental, reserved online. Check what each package includes: some exclude gear or the train, and Shinkansen tickets cannot be cancelled once issued.','Gear rental page: gala.co.jp/en/winter/rental/ (verify current details and prices).',[],'Bring gloves, hat, goggles, sunscreen and ID. Gear rental is not automatic.'],
+ [T,'Early','Tokyo → Echigo-Yuzawa → GALA Yuzawa','Dedicated day trip, add nothing else. About 70–80 min by Joetsu Shinkansen, roughly hourly.','Tokyo Station → Joetsu Shinkansen → Echigo-Yuzawa → GALA Yuzawa (seasonal station, connected to the ski centre).',['Tokyo Station','Echigo-Yuzawa Station','GALA Yuzawa Ski Resort'],'Verify train times and the last return.']]},
+{d:'2027-01-03',city:'Nikko',title:'Nikko day trip',b:[
+ [N,'Decide later','Tokyo → Nikko, three options','Nothing booked. All take roughly 2 h each way. Decide closer to the date; reserve seats on the limited express if you pick Tobu or the direct train.','',[]],
+ [T,'Option A','Tobu Spacia from Asakusa','Limited express to Tobu-Nikko. Reserved seats, scenic, and the easy choice if starting from Asakusa.','Asakusa → Tobu Limited Express Spacia → Tobu-Nikko.',['Asakusa Station','Tobu Nikko Station']],
+ [T,'Option B','Direct Spacia Nikko from Shinjuku','JR–Tobu through limited express, no change. Fewer departures a day, so check the timetable first. Nearest to you from Setagaya.','Shinjuku Station → Spacia Nikko → Tobu-Nikko.',['Shinjuku Station','Tobu Nikko Station']],
+ [T,'Option C','Shinkansen via Utsunomiya','Tohoku Shinkansen then a transfer. About 100 min with a good connection. Useful if the other trains are full.','Tokyo or Ueno → Tohoku Shinkansen → Utsunomiya → JR Nikko Line → JR Nikko.',['Tokyo Station','Utsunomiya Station','JR Nikko Station']],
+ [S,'Day','Toshogu Shrine and cedar avenue','From either Nikko station it is a short bus or about a 15–20 min walk (verify).','',['Nikko Toshogu']],
+ [S,'Optional','Kegon Falls and Lake Chuzenji','Needs a separate mountain bus from Nikko. A bus pass such as the Tobu Bus Chuzenji Onsen Pass (about ¥2,300 per one source) covers it. Winter ice can affect roads and the falls area, so check.','',['Kegon Falls'],'Check Tobu Bus winter operation and road conditions.']]},
+{d:'2027-01-04',city:'Tokyo → HK → Bengaluru',title:'Haneda 10:10, home by 00:15',b:[
+ [T,'~06:30 leave','Tokyo → Haneda T3','CX543 departs 10:10. Keep the morning calm. Check the Setagaya to Haneda route the night before.','Wabi Sabi → Nishi-Taishido Station → Sangenjaya → Shibuya → Yamanote to Shinagawa → Keikyu to Haneda T3 (about 60–75 min).',['Haneda Airport Terminal 3','Wabi Sabi Hostel Setagaya Tokyo'],'Arrive at least 2 hours before departure.'],
+ [T,'14:25 → 20:45','Hong Kong layover','CX543 lands T1 at 14:25 and CX623 leaves T1 at 20:45, about 6h20 in the same terminal. Same itinerary, so confirm at Haneda check-in that bags are checked through to Bengaluru.','',['Hong Kong International Airport Terminal 1']],
+ [T,'20:45 → 00:15 (+1)','CX623 Hong Kong → Bengaluru','Arrives Kempegowda T2 on 5 Jan. 1 piece of checked baggage, Economy Light.','Hong Kong T1 → CX623 → Bengaluru Kempegowda T2.',['Hong Kong International Airport Terminal 1','Kempegowda International Airport Terminal 2 Bengaluru']]]}
+];
+
+// coordinates from Japan 2026.kmz
+const GEO={"Narita Airport T2": "35.770178,140.3843215", "Haneda Airport Terminal 3": "35.5482964,139.7779951", "Sakura Hostel Asakusa Tokyo": "35.7160224,139.7948263", "Golden Gai Shinjuku": "35.6941118,139.7047611", "Omoide Yokocho": "35.6927037,139.6995778", "Senso-ji": "35.7147651,139.7966553", "Nakamise-dori": "35.7118413,139.7964542", "Tokyo Skytree": "35.7100627,139.8107004", "Akihabara Station": "35.7022589,139.7744733", "Yanaka Ginza": "35.7276965,139.7657226", "Ueno Park": "35.7147557,139.7734312", "Hakone Ropeway": "35.2443406,139.0199533", "Lake Ashi Hakone": "35.1899925,139.0245259", "Hakone-Yumoto Station": "35.2332816,139.1035878", "Odawara Station": "35.2648307,139.1523086", "Kyoto Station": "34.985849,135.7587667", "Fushimi Inari Taisha": "34.9676945,135.7791876", "Nishiki Market": "35.0050258,135.764723", "Arashiyama Bamboo Grove": "35.0168187,135.6713013", "Kyoto Tower": "34.9875205,135.7592518", "Kinkaku-ji": "35.03937,135.7292431", "Ryoan-ji": "35.0343993,135.7181792", "Philosopher's Path Kyoto": "35.021665,135.7943593", "Nijo Castle": "35.0140379,135.7484258", "Pontocho Alley": "35.0039339,135.7710439", "Demachiyanagi Station": "35.0304996,135.7732283", "Kurama Station": "35.112925,135.772521", "Kibune Shrine": "35.1222104,135.7621687", "Kurama Onsen": "35.118783,135.776091", "Expo Hostel Kyoto": "35.036538,135.746341", "Shinsekai": "34.6536961,135.5056189", "Osaka Museum of History": "34.6826141,135.5207975", "Kuromon Ichiba Market": "34.6653511,135.5062417", "Dotonbori": "34.6686471,135.5030983", "Osaka Castle": "34.6872571,135.5258546", "3-14-1 Tachibana Nishinari Osaka": "34.6381731,135.4875149", "Shin-Osaka Station": "34.7334658,135.5002547", "Hiroshima Station": "34.397667,132.4753786", "Hiroshima Peace Memorial Park": "34.3926867,132.4522012", "Atomic Bomb Dome": "34.395483,132.453592", "Okonomimura Hiroshima": "34.3914342,132.4619014", "WeBase Hiroshima": "34.3901487,132.459272", "Itsukushima Shrine": "34.2959896,132.3198285", "Mt. Misen": "34.2795127,132.3198084", "Wabi Sabi Hostel Setagaya Tokyo": "35.6474531,139.6670326"};
+const MAP='https://www.google.com/maps/search/?api=1&query=';
+const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const nav=document.getElementById('nav');
+nav.innerHTML='<div class="grp">Info</div><a href="#bookings">Bookings</a><a href="#suica">Suica plan</a><a href="#map">Trip map</a><div class="grp">Days</div>'+
+ DAYS.map(x=>`<a href="#d-${x.d}"><b>${fmt(x.d).slice(5,11)}</b>${esc(x.city)}</a>`).join('')+
+ '<div class="grp">More</div><a href="#open">To do</a>';
+
+document.getElementById('days').innerHTML=DAYS.map(x=>`
+<article class="day" id="d-${x.d}">
+ <div class="dayhead"><span class="date">${fmt(x.d)}</span><h3>${esc(x.title)}</h3><span class="city">${esc(x.city)}</span></div>
+ <div class="blocks">${x.b.map(([k,tm,ti,tx,route,pills,warn])=>`
+  <div class="blk k-${k}" data-k="${k}">
+   <div class="tm">${esc(tm)}</div>
+   <div><h4>${esc(ti)}${k===T?'<span class="tag">Transport</span>':''}</h4>
+   ${tx?`<p>${esc(tx)}</p>`:''}
+   ${route?`<div class="route">${esc(route)}</div>`:''}
+   ${warn?`<div class="warn">⚠ ${esc(warn)}</div>`:''}
+   ${pills&&pills.length?`<div class="pills">${pills.map(p=>`<a class="pill" href="${MAP+(GEO[p]||encodeURIComponent(p+(/airport|station|terminal/i.test(p)?'':' Japan')))}" target="_blank" rel="noopener"><span>📍 ${esc(p)}</span></a>`).join('')}</div>`:''}
+   </div>
+  </div>`).join('')}</div>
+</article>`).join('');
+
+// search + filter: dims only, never hides, never removes days
+let f='all';
+const q=document.getElementById('q'),cnt=document.getElementById('count');
+function apply(){
+ const t=q.value.trim().toLowerCase();let hits=0;
+ document.querySelectorAll('.day').forEach(day=>{
+  let any=false;
+  day.querySelectorAll('.blk').forEach(b=>{
+   const kindOk=f==='all'||b.dataset.k===f;
+   const txtOk=!t||b.textContent.toLowerCase().includes(t);
+   const ok=kindOk&&txtOk;
+   b.classList.toggle('dim',!ok);
+   b.classList.toggle('hit',!!t&&ok);
+   if(ok){any=true;if(t)hits++;}
+  });
+  day.classList.toggle('dim',(t||f!=='all')&&!any);
+ });
+ cnt.textContent=t?hits+' match'+(hits===1?'':'es'):'';
+}
+q.addEventListener('input',apply);
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+ document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+ c.classList.add('on');f=c.dataset.f;apply();
+}));
+
+const menu=document.getElementById('menu'),scrim=document.getElementById('scrim');
+const setMenu=o=>{menu.classList.toggle('open',o);scrim.classList.toggle('open',o)};
+document.getElementById('burger').onclick=()=>setMenu(true);
+document.getElementById('close').onclick=()=>setMenu(false);
+scrim.onclick=()=>setMenu(false);
+menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+// day jump strip (mobile): highlights the day in view
+const strip=document.getElementById('strip');
+strip.innerHTML=DAYS.map(x=>{const d=new Date(x.d+'T00:00:00');return `<a href="#d-${x.d}" data-d="d-${x.d}"><b>${d.getDate()}</b><small>${d.toLocaleDateString('en-GB',{month:'short'})}</small></a>`}).join('');
+const sl=[...strip.children];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;sl.forEach(l=>l.classList.toggle('on',l.dataset.d===e.target.id));const a=strip.querySelector('.on');if(a&&strip.offsetParent)strip.scrollTo({left:a.offsetLeft-strip.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})})},{rootMargin:'-25% 0px -65% 0px'});
+document.querySelectorAll('.day').forEach(d=>io.observe(d));
+new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting))sl.forEach(l=>l.classList.remove('on'))},{rootMargin:'-25% 0px -65% 0px'}).observe(document.getElementById('bookings'));
+new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting))sl.forEach(l=>l.classList.remove('on'))},{rootMargin:'-25% 0px -65% 0px'}).observe(document.getElementById('open'));
+
+// trip map: only load with an internet connection, otherwise show a message
+const mf=document.getElementById('mapframe'),mm=document.getElementById('mapmsg');
+let mapOk=false,mapTimer;
+function mapState(){
+ if(navigator.onLine){
+  mm.hidden=true;mf.parentElement.hidden=false;
+  if(!mf.getAttribute('src')){mf.src=mf.dataset.src;
+   clearTimeout(mapTimer);mapTimer=setTimeout(()=>{if(!mapOk)mm.hidden=false},15000)}
+ }else{mf.parentElement.hidden=true;mm.hidden=false}
+}
+mf.addEventListener('load',()=>{if(mf.getAttribute('src')){mapOk=true;mm.hidden=true}});
+addEventListener('online',()=>{mf.removeAttribute('src');mapOk=false;mapState()});
+addEventListener('offline',mapState);
+mapState();
+
+// to-do checklists (ticks saved in localStorage)
+const TODO_NOW=[
+ ['wabi','<b>Wabi Sabi Hostel:</b> message them that you reach Tokyo at 21:59 on 30 Dec and will arrive about 23:00 (check-in ends 22:00).'],
+ ['osaka','<b>Osaka Airbnb:</b> ask the host whether you can drop bags early on 27 Dec (check-in 15:00).'],
+ ['sky','<b>Skydive Nippon:</b> email contact@skydivenippon.com or call +81-80-5520-6187 and ask about station pickup, then pre-book a taxi. Meeting time is 21 Dec 08:15; cancel or change before 18 Dec if needed.'],
+ ['cash','<b>Cash:</b> withdraw ¥85,000 for the skydiving fee, paid at reception on the day. Foreign cards often fail at some ATMs, so use a 7-Eleven ATM.'],
+ ['gala','<b>GALA Yuzawa (2 Jan):</b> book the Shinkansen, lift pass and gear plus clothing rental. Nothing is booked yet.'],
+ ['knife','<b>Knife-making workshop (25 Dec):</b> choose a Kyoto workshop and book it.'],
+ ['chop','<b>Chopstick workshop:</b> decide where and when, then book it.'],
+ ['hakone','<b>HAKONE TENT:</b> ask if they can hold bags from about 12:30 on 22 Dec. Decide on the Hakone Freepass versus paying per ride.'],
+ ['nikko','<b>Nikko (3 Jan):</b> pick Option A, B or C and reserve seats if needed.']
+];
+const TODO_LATER=[
+ ['l1','Hakone Tozan Line timetable (Hakone-Yumoto to Gora on 22 Dec, Gora to Odawara on 23 Dec).'],
+ ['l2','Hakone ropeway and Miyajima Misen ropeway status and winter hours.'],
+ ['l3','New Year closures (29 Dec–3 Jan): Nijo Castle, Osaka Castle, Kuromon, Hamarikyu, restaurants.'],
+ ['l4','Joetsu Shinkansen times and the last return from Yuzawa.'],
+ ['l5','Nikko train times, and the Tobu Bus winter service and road conditions to Kegon Falls.'],
+ ['l6','New Year last-train times in Tokyo on 31 Dec.'],
+ ['l7','Setagaya to Haneda route for the 4 Jan morning (Nishi-Taishido to Haneda T3).'],
+ ['l8','Convenience stores are the fallback meal during closures.']
+];
+let done={};try{done=JSON.parse(localStorage.getItem('jp-todo')||'{}')}catch(e){}
+function renderTodo(id,list){
+ document.getElementById(id).innerHTML=list.map(([k,t])=>`<label><input type="checkbox" data-k="${k}"${done[k]?' checked':''}><span>${t}</span></label>`).join('');
+}
+renderTodo('todo-now',TODO_NOW);renderTodo('todo-later',TODO_LATER);
+document.getElementById('open').addEventListener('change',e=>{
+ const c=e.target;if(!c.dataset.k)return;done[c.dataset.k]=c.checked;
+ try{localStorage.setItem('jp-todo',JSON.stringify(done))}catch(err){}
+});
+</script>
+</body>
+</html>
