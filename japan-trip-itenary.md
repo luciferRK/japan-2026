@@ -474,6 +474,13 @@ Start early and use the Disney Resort App for queue management.
 - Lift ticket: show the QR code at the Ski Center 2nd floor Information Counter, 7:30–15:00.
 - Gear and clothing rental: book separately (gala.co.jp/en/winter/rental/, verify prices). Bring gloves, hat, goggles, sunscreen and ID.
 
+**First-timer and resort notes**
+- Peak holiday day, so expect queues for lifts and rental. Take a beginner lesson if you can (the resort has a ski school with English-speaking instructors, book ahead, price not verified).
+- The plan is a 1-day ticket with no night skiing. Confirm on the final booking screen whether the ¥20,100 includes the Shinkansen round trip before paying.
+- Ski centre next to the station: lockers (about ¥1,000), changing rooms, spa (about ¥1,500 adult), free rest area. Keep the QR code in your phone (screenshot it).
+- The resort site updates operating status at 6:00 each morning, so check before leaving. Not refunded if any part of the resort is open.
+- Gear and clothing rental: book separately online, credit card prepay. A pick-up box option costs ¥1,000 more and must be booked by 12:00 two days before (by 12:00 on 31 Dec). One booking per person; web rental takes up to 4 people at once.
+
 **SUGGESTION**
 - Keep this a dedicated day trip.
 - Do not overstuff the day with extra sightseeing.
@@ -556,6 +563,85 @@ Goal: buy a digital camera on 18 Dec in Shinjuku, or on 19 Dec in Akihabara. Sho
 - Keep the receipt and refund QR, and carry the camera in hand luggage through Haneda on 4 Jan.
 - Check your card limit for a large purchase.
 - India customs: the returning-passenger duty-free allowance was reported as ₹75,000 from Feb 2026. A camera may exceed it, so verify before buying.
+
+---
+
+## 4d) Saved Places From My Maps (Japan 2026.kmz)
+
+Pins from the Google My Maps, grouped as in the map. Coordinates are latitude, longitude. A label shows pins that are not part of the current plan. Map link: https://www.google.com/maps/d/viewer?mid=16spjQsBAg-DLGQYfQsyEV14zSk66Q3c
+
+**Airport**
+- Narita International Airport: 35.77018, 140.38432
+- Haneda Airport: 35.54830, 139.77800
+
+**Tokyo + Hakone**
+- Omoide Yokocho Memory Lane: 35.69270, 139.69958
+- Shinjuku Golden-Gai: 35.69411, 139.70476
+- Sensō-ji: 35.71477, 139.79666
+- Nakamise Shopping Street: 35.71184, 139.79645
+- Tokyo Skytree: 35.71006, 139.81070
+- Akihabara: 35.70226, 139.77447
+- Yanaka Ginza: 35.72770, 139.76572
+- Yanaka Cemetery (saved, not in plan): 35.72400, 139.77030
+- Ueno Park: 35.71476, 139.77343
+- Tokyo National Museum (saved, not in plan): 35.71884, 139.77652
+- Toyosu (for food): 35.65459, 139.79652
+- Hakone Ropeway: 35.24434, 139.01995
+- Hakone Sightseeing Cruise: 35.18999, 139.02453
+- Ryokan Hakone Ginyu (saved, not booked (you booked HAKONE TENT)): 35.24311, 139.06273
+- Nikko (3 Jan day trip, not booked): 36.71990, 139.69824
+
+**Kyoto**
+- Fushimi Inari Taisha: 34.96769, 135.77919
+- Nishiki Market: 35.00503, 135.76472
+- Arashiyama Bamboo Forest: 35.01682, 135.67130
+- Nidec Kyoto Tower: 34.98752, 135.75925
+- Kinkaku-ji: 35.03937, 135.72924
+- Hojo Teien (Rock Garden) (saved, not in plan): 35.03440, 135.71818
+- Tetsugaku No Michi: 35.02166, 135.79436
+- Nijō Castle: 35.01404, 135.74843
+- Pontocho Alley (for dinner): 35.00393, 135.77104
+- Demachiyanagi Station: 35.03050, 135.77323
+- Kurama Station: 35.11292, 135.77252
+- Kifune: 35.12221, 135.76217
+- Kurama Onsen (Kurama Spa): 35.11878, 135.77609
+
+**Nara (excluded from the trip)**
+- Tōdai-ji (excluded): 34.68899, 135.83982
+- Nigatsu-do (excluded): 34.68927, 135.84424
+- Kasugataisha Shrine (excluded): 34.68155, 135.84847
+- Naramachi (excluded): 34.67600, 135.83483
+
+**Osaka**
+- Shinsaibashisuji: 34.67242, 135.50104
+- Dotonbori: 34.66865, 135.50310
+- Shinsekai Market: 34.65370, 135.50562
+- Osaka Museum of History: 34.68261, 135.52080
+- Osaka Castle: 34.68726, 135.52585
+- Kuromon Market: 34.66535, 135.50624
+- Miotsukushi Promenade (saved, not in plan): 34.69326, 135.50215
+
+**Hiroshima**
+- Peace Memorial Park - Hiroshima: 34.39269, 132.45220
+- Atomic Bomb Dome: 34.39548, 132.45359
+- Children's Peace Monument: 34.39414, 132.45277
+- Okonomimura: 34.39143, 132.46190
+- Itsukushima Jinja: 34.29599, 132.31983
+- Mount Misen: 34.27951, 132.31981
+
+**Travel Points**
+- Hakone-Yumoto Station: 35.23328, 139.10359
+- Odawara: 35.26483, 139.15231
+- Kyoto Station: 34.98585, 135.75877
+- HIROSHIMA STATION: 34.39767, 132.47538
+- Shin-Osaka Station: 34.73347, 135.50025
+
+**Stays**
+- Expo Hostel Nishi: 35.03654, 135.74634
+- Sakura Hostel Asakusa: 35.71602, 139.79483
+- わびさびホステル Wabi Sabi Hostel: 35.64745, 139.66703
+- 3-chōme-14-1 Tachibana: 34.63817, 135.48751
+- WeBase Hiroshima: 34.39015, 132.45927
 
 ---
 
@@ -669,6 +755,7 @@ Mention these naturally when relevant:
 - [ ] Osaka Airbnb: ask the host about early luggage drop on 27 Dec (check-in 15:00)
 - [ ] Skydive Nippon: email contact@skydivenippon.com or call +81-80-5520-6187 about station pickup, then pre-book a taxi. Decide by 18 Dec whether to keep it (free cancel or change deadline). Cancel or change before 18 Dec if skipping
 - [ ] Cash: withdraw ¥85,000 for the skydiving fee (7-Eleven ATM)
+- [ ] GALA gear rental (2 Jan): book gear and clothing online (credit card prepay), pick-up box (+¥1,000) by 12:00 on 31 Dec, one booking per person, and decide on a beginner lesson
 - [ ] GALA Yuzawa (2 Jan): complete the JR East Viewtravel booking (Tanigawa 403 out 08:03, Tanigawa 414 back 19:11, ¥20,100 per adult, sales open 19 Dec), then book gear and clothing rental
 - [ ] Knife-making workshop (25 Dec): choose and book
 - [ ] Chopstick workshop: decide where and when, then book
