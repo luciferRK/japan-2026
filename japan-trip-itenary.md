@@ -68,19 +68,20 @@ Master reference for the Japan trip. It combines:
   - Nearest station: Nishi-Taishido (Tokyu Setagaya Line), about 6 min walk
   - Check-in: 15:00–22:00
   - Stay: 30 Dec 2026 – 4 Jan 2027 (booked)
-  - **IMPORTANT:** You reach Tokyo at 21:59 on 30 Dec, so arrival is around 23:00. Message the hostel about late arrival.
+  - **IMPORTANT:** You reach Tokyo at 20:57 on 30 Dec, so arrival is around 21:45–22:00, right at the check-in cutoff. Tell the hostel your ETA.
 
 ### Trains / major reservations
 - **FACT:** 22 Dec 2026: Shinjuku → Hakone-Yumoto, Romancecar, departs 10:00, arrives 11:27
 - **FACT:** 23 Dec 2026: Odawara → Kyoto, Shinkansen **Kodama 827**, 13:35 → 16:34
 - **FACT:** 29 Dec 2026: Shin-Osaka → Hiroshima, Shinkansen **Nozomi 111**, 08:32 → 09:58
-- **FACT:** 30 Dec 2026: Hiroshima → Tokyo, Shinkansen **Nozomi 192**, 18:08 → 21:59
+- **FACT:** 30 Dec 2026: Hiroshima → Tokyo, Shinkansen **Nozomi 46**, 17:03 → 20:57 (changed from Nozomi 192)
 
 ### Fixed activities
 - **FACT:** Tokyo DisneySea is booked and included
 - **FACT:** TeamLab Planets is booked and included
-- **FACT:** Skydive Nippon is booked, meeting time 21 Dec 2026 at 08:15 (¥85,000 cash on the day)
+- **TENTATIVE:** Skydive Nippon is booked but may be skipped (decide by 18 Dec), meeting time 21 Dec 2026 at 08:15 (¥85,000 cash on the day)
 - **FACT:** DisneySea ticket is booked for 20 Dec
+- **PENDING:** 31 Dec Odaiba New Year countdown, lottery applied, result 18 Dec after 18:00
 - Day trips planned but **not booked**: GALA Yuzawa ski day (2 Jan), Nikko (3 Jan)
 - Workshops **not booked**: knife making and chopstick making
 
@@ -142,6 +143,9 @@ The Kyoto → Osaka day goes directly to Osaka instead.
 - Suga Shrine
 - Omoide Yokocho
 
+**Camera shopping (planned buy day)**
+- Late morning to early afternoon: Yodobashi, Map Camera, Kitamura, Five Star (see section 4c)
+
 **Anime note**
 - **SUGGESTION:** Suga Shrine staircase fits naturally as a Your Name location.
 
@@ -156,6 +160,7 @@ The Kyoto → Osaka day goes directly to Osaka instead.
 - Great day for electronics shopping.
 
 **Shopping note**
+- Backup camera shopping: Yodobashi Camera Akihabara and Nisshin Camera (see section 4c)
 - Yodobashi Camera Akihabara
 - BIC Camera nearby
 - Bring passport for tax-free shopping
@@ -183,8 +188,14 @@ Start early and use the Disney Resort App for queue management.
 
 ---
 
-### 21 Dec 2026 — Skydiving + TeamLab Planets
-**FACT:** Skydiving Nippon, Saitama. Slot: 21 Dec, 08:15.
+### 21 Dec 2026 — Skydiving (tentative) + TeamLab Planets
+**TENTATIVE:** Skydiving Nippon, Saitama. Slot: 21 Dec, 08:15. Booked but not final: decide by 18 Dec (cancel or change deadline).
+
+**If you skip the skydive (ideas)**
+- Kawagoe “Little Edo” half-day: Kurazukuri street, Bell of Time, Candy Alley, Hikawa Shrine. About 1 h from Asakusa, back by about 14:00.
+- Kamakura day trip: Great Buddha, Hasedera, Enoshima Electric Railway coast. Back at Toyosu well before 18:00.
+- Small Worlds Tokyo (Ariake): indoor miniature-world attraction in the bay area, close to the TeamLab side. A morning there then TeamLab at 18:00 saves travel. Likely timed tickets, so book ahead. Route: Asakusa → Ginza Line to Shimbashi → Yurikamome toward Toyosu to the Ariake area. Verify station, hours and price.
+- Or explore Yanaka and Ueno at ease.
 
 **Details from the booking confirmation**
 - Operator: Skydive Nippon, Cameraman Package (photos and video included)
@@ -204,8 +215,12 @@ Start early and use the Disney Resort App for queue management.
 **FACT:** TeamLab Planets reservation is on Mon, 21 Dec 2026, 18:00–18:30.
 
 **Possible day structure**
-- Morning: Skydiving (meeting time 08:15)
+- Morning: Skydiving (meeting time 08:15), tentative, or one of the ideas above
 - Afternoon: Yanaka or Ueno if time allows
+  - Asakusa → Ginza Line to Ueno (about 6 min, 3 stops)
+  - Ueno → JR Yamanote or Keihin-Tohoku Line to Nippori (1 stop) → walk about 5 min to Yanaka Ginza; or walk Ueno Park → Yanaka (about 20 min)
+  - To TeamLab: Ueno → JR Yamanote to Yurakucho → Tokyo Metro Yurakucho Line to Toyosu (about 40 min), or Shimbashi → Yurikamome to Shin-Toyosu. Check the exact route.
+  - Leave by about 15:30 to keep a buffer before 18:00
 - Evening: TeamLab Planets
 - Dinner in Toyosu or Shinjuku
 
@@ -377,7 +392,7 @@ Start early and use the Disney Resort App for queue management.
 ---
 
 ### 30 Dec 2026 — Miyajima + Return to Tokyo
-**Constraint:** Nozomi 192 leaves Hiroshima at 18:08. Check out of WeBase in the morning, so store luggage (hostel storage or Hiroshima Station coin lockers).
+**Constraint:** Nozomi 46 leaves Hiroshima at 17:03. Check out of WeBase in the morning, so store luggage (hostel storage or Hiroshima Station coin lockers).
 
 | Time | Step |
 |---|---|
@@ -388,21 +403,24 @@ Start early and use the Disney Resort App for queue management.
 | 09:30 | Momijidani ropeway up (winter hours about 09:00–16:30, verify maintenance) |
 | 10:00–12:30 | Mt. Misen summit hike (about 30 min from top station), then down |
 | 12:30–14:00 | Lunch: oysters, anago, momiji manju |
-| 14:30 | **Last ferry back (hard cutoff)** |
-| 15:30 | Hiroshima Station, collect bags |
-| 17:30 | At platform with bento |
-| 18:08 | Nozomi 192 → Tokyo 21:59 |
+| 12:00 | Start coming down from Mt. Misen |
+| 14:15 | Leave the lunch area |
+| 14:30 | At the ferry pier |
+| 14:45 | **Ferry back (hard cutoff)**, then JR from Miyajimaguchi about 15:05 |
+| 15:45–16:00 | Hiroshima Station, collect bags |
+| 16:30 | At platform with bento |
+| 17:03 | Nozomi 46 → Tokyo 20:57 |
 
-- If not on the 14:30 ferry, skip the summit.
+- If behind schedule, skip the summit. If you miss the ~14:45 ferry, take the next one at once; later than about 15:15 puts the 17:03 Nozomi at risk. Check ferry and JR timetables.
 - Hiking up (Momijidani course) takes about 1.5–2 h, so take the ropeway.
 - Sunset about 16:55.
 - 30 Dec is the start of New Year closures, so check island restaurant hours.
 
-**FACT:** Hiroshima → Tokyo Shinkansen is booked (Nozomi 192, 18:08 → 21:59).
+**FACT:** Hiroshima → Tokyo Shinkansen is booked (Nozomi 46, 17:03 → 20:57).
 
 **FACT:** Tokyo stay at Wabi Sabi Hostel begins.
 - Route: Tokyo Station → Shibuya → Tokyu Den-en-toshi Line to Sangenjaya → Tokyu Setagaya Line to Nishi-Taishido → walk about 6 min. Allow 45–60 min.
-- **IMPORTANT:** Arrival is around 23:00, after the 22:00 check-in cutoff. Message the hostel beforehand.
+- **IMPORTANT:** Arrival is around 21:45–22:00, right at the 22:00 check-in cutoff. Tell the hostel your ETA.
 
 ---
 
@@ -411,6 +429,12 @@ Start early and use the Disney Resort App for queue management.
 - Hamarikyu Gardens
 - Ginza
 - Akihabara if needed
+
+**Odaiba countdown (lottery applied, not confirmed)**
+- Event: Tokyo New Year's Eve '26/27 countdown, Odaiba Seaside Park, Fountain area B, Rinkai Line return included
+- Doors 22:15, main program 23:30, ends 00:10
+- Result: email on 18 Dec after 18:00. If you win, payment is taken when the draw is confirmed, with no changes or refunds
+- If you do not win, use the options below
 
 **Evening options**
 - Zojoji Temple
@@ -443,15 +467,12 @@ Start early and use the Disney Resort App for queue management.
 ---
 
 ### 2 Jan 2027 — GALA Yuzawa Skiing
-**Status:** planned, **nothing booked yet**. Plan is to rent gear.
-- Tokyo Station → Joetsu Shinkansen → Echigo-Yuzawa → GALA Yuzawa (seasonal station, connected to the ski centre). About 70–80 min, roughly hourly.
-
-**What to book (peak holiday day)**
-- Round-trip Shinkansen Tokyo ⇄ Echigo-Yuzawa, or a package that bundles train and lift pass
-- Lift pass
-- Ski gear and clothing rental, reserved online (resort rental page: gala.co.jp/en/winter/rental/, verify details and prices)
-- Check what each package includes: some exclude gear or the train, and Shinkansen tickets cannot be cancelled once issued
-- Bring gloves, hat, goggles, sunscreen and ID
+**Status:** train and lift plan selected on JR East Viewtravel, **not booked yet** (sales listed from 19 Dec 2026). Gear rental still to book.
+- Plan: GALA Yuzawa Gondola and Lift 1-Day Ticket [V], ¥20,100 per adult, round-trip reserved seats. No night skiing. Date change and refund not possible on the day; no refund if any part of the resort is open.
+- Out: Tanigawa 403, Tokyo 08:03 → GALA Yuzawa 09:38. Leave Nishi-Taishido about 06:45.
+- Back: Tanigawa 414, GALA Yuzawa 19:11 → Tokyo 20:40.
+- Lift ticket: show the QR code at the Ski Center 2nd floor Information Counter, 7:30–15:00.
+- Gear and clothing rental: book separately (gala.co.jp/en/winter/rental/, verify prices). Bring gloves, hat, goggles, sunscreen and ID.
 
 **SUGGESTION**
 - Keep this a dedicated day trip.
@@ -510,6 +531,33 @@ Suggestions for lighter days. None are booked. Check opening hours and year-end 
 - **29 Dec (Hiroshima):** Hiroshima Castle and Shukkeien Garden; Hondori arcade.
 - **31 Dec (Tokyo):** Gotokuji and Shimokitazawa in Setagaya; Tsukiji Outer Market (many stalls close for year-end, verify).
 - **1 Jan (Tokyo):** Nakameguro canal and Daikanyama; Shibuya Sky at sunset (book a timed ticket).
+
+## 4c) Camera Shopping Plan (18 Dec, backup 19 Dec)
+
+Budget: about ₹60–70k for camera plus lens (about ¥103,000–121,000 at roughly ₹0.58 per ¥, verify the rate). Priority: new first, then used. Brands: Canon or Sony first.
+
+Goal: buy a digital camera on 18 Dec in Shinjuku, or on 19 Dec in Akihabara. Shops were picked from a PetaPixel guide plus web checks. Prices are not verified, so compare on kakaku.com and the shop sites first. Hours below differ by source, so check them the day before.
+
+**18 Dec, Shinjuku west side (about 11:00–14:00)**
+- **Yodobashi Camera Shinjuku West** (new only): 1-11-1 Nishi-Shinjuku, tel 03-3346-1010, about 9:30–22:00. Steps from the West Exit. Loyalty points about 10% (verify).
+- **Map Camera Shinjuku** (new and used, best used stop): 1-12-5 Nishi-Shinjuku, Blanche Building, about 5 min from the West Exit. About 11:00–19:00 (verify). 10,000–15,000 used items, trade-in on 5F. Tel 0120-153383.
+- **Kitamura Camera Shinjuku** (new and used): 3-26-14 Shinjuku, six floors, about 10:00–21:00. Used on 4F, new on 2F. Tel 03-5361-8300. One body plus lens set only for tax-free, and tax-free purchases exclude its warranties.
+- **Five Star Camera** (used, film and digital): 1-13-6 Nishi-Shinjuku, Hamayu Building 2F plus basement. Tel 0120-079797. Better for vintage and bargains.
+
+**19 Dec, Akihabara (backup)**
+- **Yodobashi Camera Akihabara** (new): beside Akihabara Station, about 9:30–22:00. Address to verify.
+- **Nisshin Camera** (used and new digital): 1F Akihabara Seishin Building, 1-13 Kanda Iwamotocho. Tel 03-3251-7504. Hours differ by source (about 10:00–19:00).
+
+**Optional, not scheduled**
+- Fujiya Camera, Nakano (new and used with condition ratings): 5-61-1 Nakano, about 10:00–20:30. Further out, so only if you have time.
+
+**Tax-free and buying notes**
+- Japan switched to a refund system for purchases from 1 Nov 2026: you pay the full tax-inclusive price, then the tax is refunded after export is confirmed at departure (within 90 days). Bring your passport. Kitamura says one body plus lens set is tax-free.
+- Keep the receipt and refund QR, and carry the camera in hand luggage through Haneda on 4 Jan.
+- Check your card limit for a large purchase.
+- India customs: the returning-passenger duty-free allowance was reported as ₹75,000 from Feb 2026. A camera may exceed it, so verify before buying.
+
+---
 
 ## 5) Station / Transit Cheat Sheet
 
@@ -617,11 +665,11 @@ Mention these naturally when relevant:
 ## 9) To Do and Check Later
 
 ### Only you can do these
-- [ ] Wabi Sabi Hostel: message them that you reach Tokyo at 21:59 on 30 Dec and arrive about 23:00 (check-in ends 22:00)
+- [ ] Wabi Sabi Hostel: tell them you reach Tokyo at 20:57 on 30 Dec and arrive about 21:45–22:00 (check-in ends 22:00)
 - [ ] Osaka Airbnb: ask the host about early luggage drop on 27 Dec (check-in 15:00)
-- [ ] Skydive Nippon: email contact@skydivenippon.com or call +81-80-5520-6187 about station pickup, then pre-book a taxi. Cancel or change before 18 Dec if needed
+- [ ] Skydive Nippon: email contact@skydivenippon.com or call +81-80-5520-6187 about station pickup, then pre-book a taxi. Decide by 18 Dec whether to keep it (free cancel or change deadline). Cancel or change before 18 Dec if skipping
 - [ ] Cash: withdraw ¥85,000 for the skydiving fee (7-Eleven ATM)
-- [ ] GALA Yuzawa (2 Jan): book Shinkansen, lift pass, gear and clothing rental. Nothing is booked yet
+- [ ] GALA Yuzawa (2 Jan): complete the JR East Viewtravel booking (Tanigawa 403 out 08:03, Tanigawa 414 back 19:11, ¥20,100 per adult, sales open 19 Dec), then book gear and clothing rental
 - [ ] Knife-making workshop (25 Dec): choose and book
 - [ ] Chopstick workshop: decide where and when, then book
 - [ ] HAKONE TENT: ask if they can hold bags from about 12:30 on 22 Dec. Decide on the Hakone Freepass versus paying per ride
@@ -633,7 +681,9 @@ Mention these naturally when relevant:
 - [ ] New Year closures (29 Dec–3 Jan): Nijo Castle, Osaka Castle, Kuromon, Hamarikyu, restaurants
 - [ ] Joetsu Shinkansen times and the last return from Yuzawa
 - [ ] Nikko train times, and Tobu Bus winter service and road conditions to Kegon Falls
+- [ ] Camera purchase (18 Dec, backup 19 Dec): budget about ₹60–70k (about ¥103,000–121,000), new first then used, Canon or Sony first. Compare prices on kakaku.com and the shop sites, bring your passport, keep the receipt and refund QR, carry the camera in hand luggage on 4 Jan, check card limit and India duty-free allowance
 - [ ] New Year last-train times in Tokyo on 31 Dec
+- [ ] 18 Dec after 18:00: check the Odaiba countdown lottery result email (payment is taken automatically if you win, no refund)
 - [ ] Setagaya to Haneda route for the 4 Jan morning
 
 ---
